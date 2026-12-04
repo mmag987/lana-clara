@@ -225,3 +225,12 @@ h1, h2, h3, p { margin-top: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+/* Bloque "más guías" en el inicio (visible también en celular) */
+.more-guides { padding-top: 72px; padding-bottom: 72px; }
+.more-guides h2 { margin: 0 0 22px; font-size: clamp(30px, 7vw, 48px); font-weight: 900; letter-spacing: -1.5px; line-height: 1.05; }
+.more-guides-list { display: grid; gap: 10px; margin: 0 0 26px; padding: 0; list-style: none; }
+.more-guides-list a { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 18px; border: 1px solid rgba(198, 244, 50, .28); border-radius: 12px; color: inherit; font-weight: 700; text-decoration: none; transition: border-color .2s ease, background .2s ease; }
+.more-guides-list a span { color: var(--lime); }
+.more-guides-list a:hover { border-color: var(--lime); background: rgba(198, 244, 50, .06); }
+@media (min-width: 700px) { .more-guides-list { grid-template-columns: repeat(2, 1fr); } .more-guides .button { width: auto; display: inline-flex; padding-left: 28px; padding-right: 28px; } }
