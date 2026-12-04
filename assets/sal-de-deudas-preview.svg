@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 680" role="img" aria-labelledby="title desc">
+  <title id="title">Sal de deudas en 90 días</title>
+  <desc id="desc">Portada verde oscuro de Lana Clara con una ruta ascendente color lima y el título de la guía.</desc>
+  <defs><linearGradient id="cover" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#164d35"/><stop offset="1" stop-color="#0b1f17"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#07150f" flood-opacity=".28"/></filter></defs>
+  <g filter="url(#shadow)"><path d="M56 25h402c9 0 16 7 16 16v598c0 9-7 16-16 16H56c-9 0-16-7-16-16V41c0-9 7-16 16-16Z" fill="url(#cover)"/><path d="M56 25h20v630H56c-9 0-16-7-16-16V41c0-9 7-16 16-16Z" fill="#c6f432"/><circle cx="409" cy="106" r="25" fill="#c6f432" opacity=".14"/><circle cx="409" cy="106" r="9" fill="#c6f432"/>
+    <text x="101" y="94" fill="#c6f432" font-family="Montserrat,Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="3">LANA CLARA</text>
+    <text x="98" y="204" fill="#f5f7f1" font-family="Montserrat,Arial,sans-serif" font-size="40" font-weight="800">UN PLAN CLARO</text>
+    <text x="96" y="300" fill="#c6f432" font-family="Montserrat,Arial,sans-serif" font-size="72" font-weight="900" letter-spacing="-5">SAL DE</text>
+    <text x="96" y="380" fill="#c6f432" font-family="Montserrat,Arial,sans-serif" font-size="72" font-weight="900" letter-spacing="-5">DEUDAS</text>
+    <text x="96" y="478" fill="#f5f7f1" font-family="Montserrat,Arial,sans-serif" font-size="84" font-weight="900" letter-spacing="-6">EN 90</text>
+    <text x="96" y="555" fill="#f5f7f1" font-family="Montserrat,Arial,sans-serif" font-size="68" font-weight="900" letter-spacing="-5">DÍAS.</text>
+    <path d="M101 596h82v-14h55v-15h54v-14h65" fill="none" stroke="#c6f432" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="101" y="631" fill="#d6dfd9" font-family="Montserrat,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="1">ORDENA. PRIORIZA. AVANZA.</text>
+  </g>
+</svg>

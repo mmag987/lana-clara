@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mimi080306.github.io/lana-clara/sitemap.xml
