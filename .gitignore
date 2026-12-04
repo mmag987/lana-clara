@@ -1,10 +1,3 @@
 .DS_Store
-# Guías extra en pausa: sus PDFs aún muestran marcas [VERIFICAR]. Quita estas líneas cuando estén revisadas.
-guias/
-assets/sal-de-deudas-90-dias.pdf
-assets/primera-inversion-1000.pdf
-assets/primer-sueldo.pdf
-assets/tarjeta-a-tu-favor.pdf
-assets/declaracion-anual-sat.pdf
 .env
 *.key
