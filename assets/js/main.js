@@ -1,5 +1,5 @@
 /* Configura aquí el endpoint de tu formulario de Formspree. */
-const FORM_ENDPOINT = "https://formspree.io/f/REEMPLAZA_ID";
+const FORM_ENDPOINT = "https://formspree.io/f/moewazny";
 
 document.querySelectorAll("[data-year], #year").forEach((node) => {
   node.textContent = new Date().getFullYear();
